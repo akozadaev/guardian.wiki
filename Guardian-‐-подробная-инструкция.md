@@ -866,22 +866,3 @@ guardian_active_tunnels
 | `make hey-install` | Установка `hey` |
 
 ---
-
-## 9. Карта репозитория
-
-```
-cmd/proxy          - точка входа
-cmd/openapi        - генератор OpenAPI
-internal/api       - proxy + admin handlers
-internal/auth      - JWT, RBAC, rate, OAuth2 validator
-internal/filter    - Filter Engine
-internal/proxy     - forward / CONNECT / SSRF
-internal/repository- PostgreSQL
-internal/cache     - Redis + memory
-internal/queue     - Kafka / Nop
-internal/server    - wiring и lifecycle
-configs/           - config.yaml
-migrations/        - SQL
-deploy/            - k8s, haproxy, prometheus
-docs/              - документация
-```
