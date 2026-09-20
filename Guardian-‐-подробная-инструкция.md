@@ -297,7 +297,7 @@ OAuth2 вызывается не "по URL IdP из клиента", а внут
 - Поля: `method`, `url`, `path`, `query`, `host`, `ip`, `content_type`, `body_size`, `body`, `header.*`, `user_id`, `role`.
 - Пустой `AND`/`OR` без детей отклоняется валидацией.
 
-Подробнее: [admin-guide.md](./admin-guide.md).
+Подробнее в руководстве администратора
 
 ### Безопасность
 
